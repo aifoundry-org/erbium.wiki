@@ -6,7 +6,7 @@ From the commercial point of view, the goal of Erbium is not to disrupt the micr
 
 ## Erbium Hardware Features
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/1d89f0fa-e1d5-4977-838b-440a5a5b0d97" />
+<img width="1000" alt="image" src="https://raw.githubusercontent.com/aifoundry-org/erbium/refs/heads/main/erbium-design.png" />
 
 * Processor(s)
   * Full ET Neighborhood of 8 Minion cores running at 1GHz
