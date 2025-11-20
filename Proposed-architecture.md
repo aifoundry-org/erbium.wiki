@@ -9,7 +9,7 @@ From the commercial point of view, the goal of Erbium is not to disrupt the micr
 <img width="1000" alt="image" src="https://raw.githubusercontent.com/aifoundry-org/erbium/refs/heads/main/erbium-design.png" />
 
 * Processor(s)
-  * Full ET Neighborhood of 8 Minion cores running at 1GHz
+  * Full ET Neighborhood of [8 Minion cores](https://github.com/aifoundry-org/et-man/blob/main/ET%20Minion%20Overview.pdf) running at 1GHz
   * 1 TOPS compute power
     * these should be peak ops per cycle per Minion (and per lane, there are 8 lanes per Minion):
       * fp32: 16 ops (per lane: 1 TFMA block does 2 ops)
