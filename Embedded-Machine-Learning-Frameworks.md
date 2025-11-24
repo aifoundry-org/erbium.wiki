@@ -60,6 +60,17 @@ xor(0,255) = 1
 xor(255,255) = 0
 ```
 
+## Framework capabilities and limitations
+* CNN support is implemented through [TinyMaix](https://github.com/emlearn/emlearn-micropython/blob/10785728df7cb821514c0499b5185b0c8c813be3/README.md?plain=1#L29) library and very limited.
+* Also it appears that even existing implementations of CNN are experiencing some level of degradation on [Cifar-10](https://github.com/emlearn/emlearn/blob/1487cf4593a9ec6a3ba5ed90baff78cbbfd3c724/emlearn/eml_net.h#L156) dataset. Which begs the question about a bit more advanced tasks.
+* No support for quantization [ISSUE](https://github.com/emlearn/emlearn/issues/77) for neural nets, which is technically essential.
+* Basic areas of application 
+    * Classic ML approaches for regression/classification
+    * Tiny MLP inference
+    * Limited CV-related classification
+    * Signal processing
+
+
 # LiteRT for Microcontrollers
 
 * [LiteRT for Microcontrollers overview](https://ai.google.dev/edge/litert/microcontrollers/overview)
