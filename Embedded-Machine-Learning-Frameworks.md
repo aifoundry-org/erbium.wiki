@@ -160,6 +160,16 @@ Other readings:
 * [Redefining the Edge AI Developer Experience on Arm with New ExecuTorch 1.0 GA Release](https://newsroom.arm.com/news/executorch-1-0-ga-release-edge-ai)
 * [Accelerating on-device ML on Meta’s family of apps with ExecuTorch](https://engineering.fb.com/2025/07/28/android/executorch-on-device-ml-meta-family-of-apps/)
 
+## Framework capabilities and limitations
+* Proper quantization support with 4/8 bits support for weights and activations quantization
+* Multiple backends with [XNNPACK](https://docs.pytorch.org/executorch/main/backends/xnnpack/xnnpack-overview.html) being one of them that support RISC-V architecture. Therefore main limitation - XNNPACK implementation.
+* Supported [ops](https://github.com/google/XNNPACK/blob/3c0e6a34cca9077f84cd5324fd5f6e721ccf32c4/README.md?plain=1#L18) are from XNNPACK that covers basic needs for CV and signal processing.
+* Supported by huggingface using [optimum-executorch](https://github.com/huggingface/optimum-executorch).
+* 50KB Base Footprint.
+* Selective build for specific kernels/ops.
+* Does not have native integration with ZephyrOS.
+* Scalable from simple MLP's up to LLM's.
+
 # Apache TVM
 
 * [TVM](https://tvm.apache.org/)
