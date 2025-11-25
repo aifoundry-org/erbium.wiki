@@ -131,6 +131,12 @@ x_value: 2.513274, y_value: 0.609986
 x_value: 2.827433, y_value: 0.313465
 ```
 
+## Framework capabilities and limitations
+* Proper quantization support. Not just values scaling.
+* Limited, but decent amount of supported [OPS](https://github.com/tensorflow/tflite-micro/blob/main/tensorflow/lite/micro/micro_mutable_op_resolver.h)
+* Scalability. 'LiteRT for Microcontrollers' framework operates with same .tflite format as LiteRT, which is more advanced.
+* [Custom operators](https://ai.google.dev/edge/litert/models/ops_custom) support. Very useful feature. 
+
 # ExecuTorch
 
 * [ExecuTorch](https://docs.pytorch.org/executorch/main/index.html)
