@@ -36,12 +36,12 @@ Therefore, we will focus on the Arty A7 with Vexiiriscv cores as a target for an
 
 The Zephyr OS is based on a small-footprint kernel designed for use on resource-constrained and embedded systems: from simple embedded environmental sensors and LED wearables to sophisticated embedded controllers, smart watches, and IoT wireless applications.
 
-For Zephyr, you can start here:
-
-https://docs.zephyrproject.org/latest/develop/application/index.html#overview
+As of this writing (Nov 2025), there is a draft WIP PR to add in Vexiiriscv support to Zephyr:
+* [soc: litex: split litex_vexriscv #96274](https://github.com/zephyrproject-rtos/zephyr/pull/96274)
 
 Other links:
 * [Zephyr Project Overview](https://www.zephyrproject.org/wp-content/uploads/2025/06/Zephyr-Overview-20250626.pdf)
+* [Application Development with Zephyr](https://docs.zephyrproject.org/latest/develop/application/index.html#application-development)
 
 # Apache NuttX
 
