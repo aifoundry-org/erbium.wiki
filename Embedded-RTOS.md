@@ -34,7 +34,7 @@ Therefore, we will focus on the Arty A7 with Vexiiriscv cores as a target for an
 * [Zephyr Docs](https://docs.zephyrproject.org/latest/)
 * Sponsor: Linux Foundation
 
-The Zephyr OS is based on a small-footprint kernel designed for use on resource-constrained and embedded systems: from simple embedded environmental sensors and LED wearables to sophisticated embedded controllers, smart watches, and IoT wireless applications.
+> The Zephyr OS is based on a small-footprint kernel designed for use on resource-constrained and embedded systems: from simple embedded environmental sensors and LED wearables to sophisticated embedded controllers, smart watches, and IoT wireless applications.
 
 As of this writing (Nov 2025), there is a draft WIP PR to add in Vexiiriscv support to Zephyr:
 * [soc: litex: split litex_vexriscv #96274](https://github.com/zephyrproject-rtos/zephyr/pull/96274)
@@ -51,7 +51,7 @@ Other links:
 * [Apache NuttX Docs](https://nuttx.apache.org/docs/latest/index.html)
 * Sponsor: The ASF
 
-NuttX is a free and open-source (FOSS) real-time operating system (RTOS) with an emphasis on standards compliance and small footprint. Scalable from 8-bit to 64-bit microcontroller environments, the primary governing standards in NuttX are POSIX and ANSI standards. Additional standard APIs from Unix and other common RTOS’s (such as VxWorks) are adopted for functionality not available under these standards, or for functionality that is not appropriate for deeply-embedded environments (such as fork()).
+> NuttX is a free and open-source (FOSS) real-time operating system (RTOS) with an emphasis on standards compliance and small footprint. Scalable from 8-bit to 64-bit microcontroller environments, the primary governing standards in NuttX are POSIX and ANSI standards. Additional standard APIs from Unix and other common RTOS’s (such as VxWorks) are adopted for functionality not available under these standards, or for functionality that is not appropriate for deeply-embedded environments (such as fork()).
 
 For existing applications that are expecting a POSIX/ANSI interface, NuttX offers a viable path. Notably, Erbium will almost certainly not have an MMU - so, the flat build model would likely apply.  From [Linux Processes versus NuttX Tasks](https://nuttx.apache.org/docs/latest/implementation/processes_vs_tasks.html):
 
@@ -79,7 +79,7 @@ Other links:
 * [FreeRTOS Source](https://github.com/FreeRTOS/FreeRTOS)
 * Sponsor: Amazon
 
-FreeRTOS is a market-leading embedded system RTOS supporting 40+ processor architectures with a small memory footprint, fast execution times, and cutting-edge RTOS features and libraries including Symmetric Multiprocessing (SMP), a thread-safe TCP stack with IPv6 support, and seamless integration with cloud services. It’s open-source and actively supported and maintained.
+> FreeRTOS is a market-leading embedded system RTOS supporting 40+ processor architectures with a small memory footprint, fast execution times, and cutting-edge RTOS features and libraries including Symmetric Multiprocessing (SMP), a thread-safe TCP stack with IPv6 support, and seamless integration with cloud services. It’s open-source and actively supported and maintained.
 
 Of note, ET-SoC-1 service processor runs FreeRTOS on a minion core in [Service Processor BL2 mode](https://github.com/aifoundry-org/et-platform/tree/master/device-bootloaders/src/ServiceProcessorBL2).
 
