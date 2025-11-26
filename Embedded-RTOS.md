@@ -41,7 +41,7 @@ As of this writing (Nov 2025), there is a draft WIP PR to add in Vexiiriscv supp
 
 ## Ocre
 
-[Ocre: A Tiny Open-Source Container Runtime for Embedded Systems](https://zephyrproject.org/ocre-a-tiny-open-source-container-runtime-for-embedded-systems/) is an effort to bring containers to Zephyr ecosystem via WebAssembly.  [ocre runtime](https://github.com/project-ocre/ocre-runtime) for latest source.
+[Ocre: A Tiny Open-Source Container Runtime for Embedded Systems](https://zephyrproject.org/ocre-a-tiny-open-source-container-runtime-for-embedded-systems/) is an effort to bring containers to Zephyr ecosystem via WebAssembly.  Please see [ocre runtime](https://github.com/project-ocre/ocre-runtime) for latest source.
 
 Other links:
 * [Zephyr Project Overview](https://www.zephyrproject.org/wp-content/uploads/2025/06/Zephyr-Overview-20250626.pdf) - Slides reviewing Zephyr
