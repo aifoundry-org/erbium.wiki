@@ -36,6 +36,10 @@ Therefore, we will focus on the Arty A7 with Vexiiriscv cores as a target for an
 
 The Zephyr OS is based on a small-footprint kernel designed for use on resource-constrained and embedded systems: from simple embedded environmental sensors and LED wearables to sophisticated embedded controllers, smart watches, and IoT wireless applications.
 
+For Zephyr, you can start here:
+
+https://docs.zephyrproject.org/latest/develop/application/index.html#overview
+
 Other links:
 * [Zephyr Project Overview](https://www.zephyrproject.org/wp-content/uploads/2025/06/Zephyr-Overview-20250626.pdf)
 
@@ -49,8 +53,24 @@ Other links:
 
 NuttX is a free and open-source (FOSS) real-time operating system (RTOS) with an emphasis on standards compliance and small footprint. Scalable from 8-bit to 64-bit microcontroller environments, the primary governing standards in NuttX are POSIX and ANSI standards. Additional standard APIs from Unix and other common RTOS’s (such as VxWorks) are adopted for functionality not available under these standards, or for functionality that is not appropriate for deeply-embedded environments (such as fork()).
 
+For existing applications that are expecting a POSIX/ANSI interface, NuttX offers a viable path. Notably, Erbium will almost certainly not have an MMU - so, the flat build model would likely apply.  From [Linux Processes versus NuttX Tasks](https://nuttx.apache.org/docs/latest/implementation/processes_vs_tasks.html):
+
+> NuttX can be built in several different ways:
+>
+> Kernel Build - The kernel build, selected with CONFIG_BUILD_KERNEL, uses the MCU’s Memory Management Unit (MMU) to implement processes very similar to Linux processes. There is no interesting discussion here; NuttX behaves very much like Linux.
+>
+> Flat Build - Most resource-limited MCUs have no MMU and the code is built as a blob that runs in an unprotected, flat address space out of on-chip FLASH memory. This build mode is selected with CONFIG_BUILD_FLAT and is, by far, the most common way that people build NuttX. This is the interesting case to which this Wiki page is directed.
+>
+> Protected Build - Another build option is the protected build. This is essentially the same as the flat build, but uses the MCU’s Memory Protection Unit (MPU) to separate unproctect user address ranges from protected system address ranges. The comments of this Wiki page also apply in this case.
+
+Due to the underlying POSIX compatibility making it easy to port existing applications, the full CPython interpreter has been ported and is available on select NuttX environments.  As of this writing (Nov 2025), it is available on RISC-V QEMU (emulated) and on Espressif’s ESP32-S3.  For more, please see:
+
+* [Python Interpreter on NuttX](https://nuttx.apache.org/docs/latest/applications/interpreters/python/index.html)
+* [FEATURE Python on NuttX: known issues, "TO-DO" list, and general enhancements](https://github.com/apache/nuttx-apps/issues/2884)
+
 Other links:
 
+* [NuttX Userspace API](https://nuttx.apache.org/docs/latest/reference/user/index.html)
 * [Getting Started with (Apache) NuttX RTOS - Part 1](https://www.embeddedrelated.com/showarticle/1524.php)
 
 # FreeRTOS
