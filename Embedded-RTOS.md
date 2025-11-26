@@ -39,11 +39,15 @@ Therefore, we will focus on the Arty A7 with Vexiiriscv cores as a target for an
 As of this writing (Nov 2025), there is a draft WIP PR to add in Vexiiriscv support to Zephyr:
 * [soc: litex: split litex_vexriscv #96274](https://github.com/zephyrproject-rtos/zephyr/pull/96274)
 
-## Ocre
+## Ocre - Containers on Zephyr
 
-[Ocre: A Tiny Open-Source Container Runtime for Embedded Systems](https://zephyrproject.org/ocre-a-tiny-open-source-container-runtime-for-embedded-systems/) is an effort to bring containers to Zephyr ecosystem via WebAssembly.  Please see [ocre runtime](https://github.com/project-ocre/ocre-runtime) for latest source.
+* [Ocre](https://lfedge.org/projects/ocre/)
+* [ocre-runtime Source](https://github.com/project-ocre/ocre-runtime)
+* [Ocre: A Tiny Open-Source Container Runtime for Embedded Systems](https://zephyrproject.org/ocre-a-tiny-open-source-container-runtime-for-embedded-systems/)
 
-Other links:
+> Ocre leverages WebAssembly (Wasm) to extend OCI-like software containerization to resource-constrained edge devices that have historically run firmware or embedded Linux. The Ocre runtime abstracts hardware complexity and enables code written in choice of programming language to be broken out into containerized applications that are developed and managed independently and have a footprint up to 2000X lighter than traditional container binaries.
+
+## Other links:
 * [Zephyr Project Overview](https://www.zephyrproject.org/wp-content/uploads/2025/06/Zephyr-Overview-20250626.pdf) - Slides reviewing Zephyr
 * [Application Development with Zephyr](https://docs.zephyrproject.org/latest/develop/application/index.html#application-development) - Guide to building applications with Zephyr
 
