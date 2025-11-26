@@ -40,8 +40,8 @@ As of this writing (Nov 2025), there is a draft WIP PR to add in Vexiiriscv supp
 * [soc: litex: split litex_vexriscv #96274](https://github.com/zephyrproject-rtos/zephyr/pull/96274)
 
 Other links:
-* [Zephyr Project Overview](https://www.zephyrproject.org/wp-content/uploads/2025/06/Zephyr-Overview-20250626.pdf)
-* [Application Development with Zephyr](https://docs.zephyrproject.org/latest/develop/application/index.html#application-development)
+* [Zephyr Project Overview](https://www.zephyrproject.org/wp-content/uploads/2025/06/Zephyr-Overview-20250626.pdf) - Slides reviewing Zephyr
+* [Application Development with Zephyr](https://docs.zephyrproject.org/latest/develop/application/index.html#application-development) - Guide to building applications with Zephyr
 
 # Apache NuttX
 
