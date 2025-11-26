@@ -1,0 +1,58 @@
+This page attempts to capture thoughts around various real-time operating systems (RTOS) and applicability (or not) to Erbium in a low-memory/low-core embedded environment.
+
+Please see [Embedded Inference Frameworks](https://github.com/nekkoai/atlantis/wiki/Embedded-Inference-Frameworks) for a discussion of higher-level inference frameworks.  Ideally, these frameworks would be able to run on any of the below RTOS.
+
+Other readings:
+* [Reddit Thread on Zephyr vs NuttX](http://reddit.com/r/embedded/comments/w5cq50/zephyr_vs_nuttx_could_you_tell_your_experience_on/)
+* [Reddit Thread on Zephyr vs FreeRTOS](https://www.reddit.com/r/embedded/comments/1ml6zse/looking_for_realworld_pros_of_zephyr_over_freertos/)
+
+# Erbium Constraints
+
+As of this writing (Nov 2025), Erbium is expected to have roughly the following [proposed architecture](https://github.com/aifoundry-org/erbium/wiki/Proposed-architecture):
+* Full ET Neighborhood of [8 Minion cores](https://github.com/aifoundry-org/et-man/blob/main/ET%20Minion%20Overview.pdf) running at 1GHz
+* RISC-V ISA - specifically RV64IMFC + Zicsr + Zifenci
+* 16MB of MRAM
+* PLIC interrupt controller
+* No MMU
+
+As of this writing (Nov 2025), the direction is that SMP configurations are likely not to be supported in Erbium.  Therefore, addressing all 8 minions would require something like [OpenAMP](https://www.openampproject.org/) or yet-to-be-determined frameworks.
+
+
+# Zephyr
+
+* [Zephyr](https://www.zephyrproject.org/)
+* [Zephyr Source](https://github.com/zephyrproject-rtos/zephyr)
+* [Zephyr Docs](https://docs.zephyrproject.org/latest/)
+* Sponsor: Linux Foundation
+
+The Zephyr OS is based on a small-footprint kernel designed for use on resource-constrained and embedded systems: from simple embedded environmental sensors and LED wearables to sophisticated embedded controllers, smart watches, and IoT wireless applications.
+
+Other links:
+* [Zephyr Project Overview](https://www.zephyrproject.org/wp-content/uploads/2025/06/Zephyr-Overview-20250626.pdf)
+
+# Apache NuttX
+
+* [Apache NuttX](https://nuttx.apache.org/)
+* [Apache NuttX Source](https://github.com/apache/nuttx)
+* [Apache NuttX Apps](https://github.com/apache/nuttx-apps) - collection of tools, shells, network utilities, libraries, interpreters and can be used with the NuttX RTOS
+* [Apache NuttX Docs](https://nuttx.apache.org/docs/latest/index.html)
+* Sponsor: The ASF
+
+NuttX is a free and open-source (FOSS) real-time operating system (RTOS) with an emphasis on standards compliance and small footprint. Scalable from 8-bit to 64-bit microcontroller environments, the primary governing standards in NuttX are POSIX and ANSI standards. Additional standard APIs from Unix and other common RTOS’s (such as VxWorks) are adopted for functionality not available under these standards, or for functionality that is not appropriate for deeply-embedded environments (such as fork()).
+
+Other links:
+
+* [Getting Started with (Apache) NuttX RTOS - Part 1](https://www.embeddedrelated.com/showarticle/1524.php)
+
+# FreeRTOS
+
+* [FreeRTOS](https://www.freertos.org/)
+* [FreeRTOS Source](https://github.com/FreeRTOS/FreeRTOS)
+* Sponsor: Amazon
+
+FreeRTOS is a market-leading embedded system RTOS supporting 40+ processor architectures with a small memory footprint, fast execution times, and cutting-edge RTOS features and libraries including Symmetric Multiprocessing (SMP), a thread-safe TCP stack with IPv6 support, and seamless integration with cloud services. It’s open-source and actively supported and maintained.
+
+Of note, ET-SoC-1 service processor runs FreeRTOS on a minion core in [Service Processor BL2 mode](https://github.com/aifoundry-org/et-platform/tree/master/device-bootloaders/src/ServiceProcessorBL2).
+
+Other Links:
+* [DevCon23 - Refactoring FreeRTOS for the Next 20 Years](https://www.youtube.com/watch?v=1qrGycw5zEk) - 2023 talk on future of FreeRTOS from Richard Barry AWS
