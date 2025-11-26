@@ -185,6 +185,36 @@ _Open question: could we follow the breadcrumb above to support ET ISA extension
 Links:
 * https://tvm.apache.org/docs/how_to/tutorials/cross_compilation_and_rpc.html - example is assuming target can run Linux and have gRPC support; what about embedded with Zephyr?
 
+# IREE
+
+* [IREE](https://iree.dev/)
+* [IREE source](https://github.com/iree-org/iree)
+* Sponsor: Individuals (sandbox-stage project of [LF AI & Data Foundation](https://lfaidata.foundation/))
+
+IREE consist of a MLIR-based compiler and a runtime. 
+Follows usual mlir-based frameworks pattern -- model parsed and lowered down to Intermediate Representation -> target platform compiler generates device code -> device code executed by the runtime.
+
+From docs:
+
+> IREE adopts a holistic approach towards ML model compilation: the IR produced contains both the scheduling logic, required to communicate data dependencies to low-level parallel pipelined hardware/API like [Vulkan](https://www.khronos.org/vulkan/), and the execution logic, encoding dense computation on the hardware in the form of hardware/API-specific binaries like [SPIR-V](https://www.khronos.org/spir/).
+
+
+
+Because IREE is mlir-based and [TOSA](https://mlir.llvm.org/docs/Dialects/TOSA/)-compliant it seems that it supports
+* For Pytorch - similar set of operations as executorch, that is derived from [Core Aten IR](https://docs.pytorch.org/docs/stable/torch.compiler_ir.html)
+* For Tensorflow - based on [TOSA-lowerings](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/compiler/mlir/tosa/g3doc/legalization.md) provided by tensorflow itself.
+* For ONNX - uses [torch-MLIR](https://iree.dev/guides/ml-frameworks/onnx/) for operations lowering, so set of supported operations is similar to pytorch's one.
+
+
+Some interesting links:
+* [FOSDEM 2025 slides](https://archive.fosdem.org/2025/events/attachments/fosdem-2025-6643-an-introduction-to-torch-mlir/slides/237934/An_Introd_nnOMKYo.pdf)
+
+## Framework capabilities and limitations
+* Support import from JAX, ONNX, Pytorch, TensorFlow and TensorFlowLite(LiteRT)
+* Arch support: ARM, x86, RISC-V
+* As far as my understanding goes as long as frontend framework supports quantized model, it should be possible to lower it. Based on that [discussion](https://github.com/iree-org/iree/discussions/12005)
+* Not directly supported by Zephyr, but some developers reported that managed to run IREE on zephyr [SLIDES](https://static.sched.com/hosted_files/ossna2025/5d/Petr%20Kourzanov%20-%20IREE%20Zephyr%20AI%20Subsystem.pdf) [VIDEO](https://www.youtube.com/watch?v=5_niAKHw3W0)
+
 # Kenning
 
 * [Kenning](https://antmicro.github.io/kenning/)
