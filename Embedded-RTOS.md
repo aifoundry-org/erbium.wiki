@@ -39,6 +39,8 @@ Therefore, we will focus on the Arty A7 with Vexiiriscv cores as a target for an
 As of this writing (Nov 2025), there is a draft WIP PR to add in Vexiiriscv support to Zephyr:
 * [soc: litex: split litex_vexriscv #96274](https://github.com/zephyrproject-rtos/zephyr/pull/96274)
 
+## Ocre
+
 [Ocre: A Tiny Open-Source Container Runtime for Embedded Systems](https://zephyrproject.org/ocre-a-tiny-open-source-container-runtime-for-embedded-systems/) is an effort to bring containers to Zephyr ecosystem via WebAssembly.  [ocre runtime](https://github.com/project-ocre/ocre-runtime) for latest source.
 
 Other links:
