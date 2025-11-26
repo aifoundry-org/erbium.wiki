@@ -1,8 +1,6 @@
 This page attempts to capture thoughts around various frameworks and applicability (or not) to Erbium in a low-memory/low-core embedded environment.
 
-RTOS:
-* [FreeRTOS](https://www.freertos.org/) - [FreeRTOS Source](https://github.com/FreeRTOS/FreeRTOS)
-* [Zephyr](https://www.zephyrproject.org/) - [Zephyr Source](https://github.com/zephyrproject-rtos/zephyr)
+For a discussion of RTOS (such as Zephyr, Apache NuttX, FreeRTOS) suitable for Erbium, please see [Embedded RTOS](https://github.com/aifoundry-org/erbium/wiki/Embedded-RTOS).
 
 Other readings:
 * [EdgeAI Foundation](https://www.edgeaifoundation.org/) (formerly known as tinyML Foundation)
