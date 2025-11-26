@@ -21,11 +21,11 @@ As of this writing (Nov 2025), the direction is that SMP configurations are like
 
 As of this writing (Nov 2025), a simulator for Erbium has begun development in [et-platform](https://github.com/aifoundry-org/et-platform) as part of sw-sysemu.  There are also plans to create an FPGA-able target in the future.  In order to bootstrap system-level conversations while those hardware and platform efforts are underway, we need an interim substitute.
 
-Therefore, a close available workalike to the above Erbium constraints is [VexiiRiscv](https://github.com/SpinalHDL/VexiiRiscv).  This allows a RISC-V 64-bit CPU with ISA matching that of the Erbium specifications above.  It is understood that the PLIC and other peripherals will likely be different on a real Erbium board.
+Therefore, a close available workalike to the above Erbium constraints is [VexiiRiscv](https://github.com/SpinalHDL/VexiiRiscv).  This allows a RISC-V 64-bit CPU with ISA matching that of the Erbium specifications above.  VexiiRiscv is the next-generation successor of [VexRiscv](https://github.com/SpinalHDL/VexRiscv) - notably, it introduces RISC-V 64-bit ISA support which aligns with the expected Erbium ISA.  It is understood that the PLIC and other peripherals will likely be different on a real Erbium board.
 
 On a [Digilent Arty A7-100t](https://digilent.com/shop/arty-a7-100t-artix-7-fpga-development-board/) with an [Artix-7 XC7A100TCSG324-1](https://www.amd.com/en/products/adaptive-socs-and-fpgas/fpga/artix-7.html#product-table) that has ~100k logic cells, it is possible to create a 4-core RISCV64 CPU at 100MHz.  Of note, most of these RTOSes discussed here already support these Arty A7 boards with a Vexriscv core and are beginning to land support for Vexiiriscv as well.
 
-Therefore, we will focus on the Arty A7 with Vexiiriscv cores as a target for any discussions below.  As the simulator and FPGA targets become available that can replace any Vexiiriscv efforts, it is expected to revisit these workalikes.
+Therefore, we will focus on the Arty A7 with Vexiiriscv cores as a target for any discussions below.  As the Erbium simulator and FPGA targets become available that can replace any Vexiiriscv efforts, it is expected to revisit these workalikes.
 
 # Zephyr
 
