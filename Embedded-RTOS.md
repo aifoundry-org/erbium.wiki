@@ -43,7 +43,7 @@ As of this writing (Nov 2025), there is a draft WIP PR to add in Vexiiriscv supp
 
 * [Ocre](https://lfedge.org/projects/ocre/)
 * [ocre-runtime Source](https://github.com/project-ocre/ocre-runtime)
-* [Ocre: A Tiny Open-Source Container Runtime for Embedded Systems](https://zephyrproject.org/ocre-a-tiny-open-source-container-runtime-for-embedded-systems/)
+* [Ocre: A Tiny Open-Source Container Runtime for Embedded Systems](https://zephyrproject.org/ocre-a-tiny-open-source-container-runtime-for-embedded-systems/) - introduction/whitepaper on Ocre
 
 > Ocre leverages WebAssembly (Wasm) to extend OCI-like software containerization to resource-constrained edge devices that have historically run firmware or embedded Linux. The Ocre runtime abstracts hardware complexity and enables code written in choice of programming language to be broken out into containerized applications that are developed and managed independently and have a footprint up to 2000X lighter than traditional container binaries.
 
