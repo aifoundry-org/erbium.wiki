@@ -47,7 +47,7 @@ As of this writing (Nov 2025), there is a draft WIP PR to add in Vexiiriscv supp
 
 > Ocre leverages WebAssembly (Wasm) to extend OCI-like software containerization to resource-constrained edge devices that have historically run firmware or embedded Linux. The Ocre runtime abstracts hardware complexity and enables code written in choice of programming language to be broken out into containerized applications that are developed and managed independently and have a footprint up to 2000X lighter than traditional container binaries.
 
-## Other links:
+## Other links
 * [Zephyr Project Overview](https://www.zephyrproject.org/wp-content/uploads/2025/06/Zephyr-Overview-20250626.pdf) - Slides reviewing Zephyr
 * [Application Development with Zephyr](https://docs.zephyrproject.org/latest/develop/application/index.html#application-development) - Guide to building applications with Zephyr
 
