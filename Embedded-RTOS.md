@@ -114,7 +114,7 @@ Other Links:
 
 Notably, there have been efforts to bring 9front to RISC-V 64-bit - see links below.  As of this writing (December 2025), while there is a RISC-V compiler and toolchain available, RISC-V support is not yet integrated into an upstream 9front release.
 
-* [Geoff Collyer: Plan 9 on 64-bit RISC-V](https://www.youtube.com/watch?v=EOg6UzSss2A) - Talk from 9th [IWP9](https://iwp9.org/) (2023)
+* [Geoff Collyer: Plan 9 on 64-bit RISC-V](https://www.youtube.com/watch?v=EOg6UzSss2A) - Recorded talk and slides from 9th [IWP9](https://iwp9.org/) (2023)
 * [Plan 9 on 64-bit RISC-V Whitepaper](https://9e.iwp9.org/9iwp9proceedings.pdf) - page 53 onwards (from 9th IWP9 in 2023)
 * [A Plan 9 C Compiler for RISC-V RV32GC and RV64GC](http://9p.io/sources/contrib/geoff/riscv/c-riscv64.pdf) - Toolchain slides by Richard Miller (from October 2020)
 * [Geoff Collyer riscv source](http://9p.io/sources/contrib/geoff/riscv/)
