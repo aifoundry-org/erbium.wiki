@@ -11,7 +11,7 @@ Other readings:
 As of this writing (Nov 2025), Erbium is expected to have roughly the following [proposed architecture](https://github.com/aifoundry-org/erbium/wiki/Proposed-architecture):
 * Full ET Neighborhood of [8 Minion cores](https://github.com/aifoundry-org/et-man/blob/main/ET%20Minion%20Overview.pdf) running at 1GHz
 * RISC-V ISA - specifically RV64IMFC + Zicsr + Zifenci
-* 16MB of MRAM
+* 16MB of Magnetoresistive RAM (MRAM)
 * PLIC interrupt controller
 * No MMU
 
@@ -38,6 +38,15 @@ Therefore, we will focus on the Arty A7 with Vexiiriscv cores as a target for an
 
 As of this writing (Nov 2025), there is a draft WIP PR to add in Vexiiriscv support to Zephyr:
 * [soc: litex: split litex_vexriscv #96274](https://github.com/zephyrproject-rtos/zephyr/pull/96274)
+
+## MRAM support
+
+Zephyr has support for a key-value store called [Zephyr Memory Storage (ZMS)](https://docs.zephyrproject.org/latest/services/storage/zms/zms.html) suitable for MRAM:
+
+> Zephyr Memory Storage is a new key-value storage system that is designed to work with all types of non-volatile storage technologies. It supports classical on-chip NOR flash as well as new technologies like RRAM and MRAM that do not require a separate erase operation at all, that is, data on these types of devices can be overwritten directly at any time.
+
+* [ZMS Example Docs](https://docs.zephyrproject.org/latest/samples/subsys/fs/zms/README.html#zms)
+* [ZMS Example Source](https://github.com/zephyrproject-rtos/zephyr/tree/main/samples/subsys/fs/zms)
 
 ## Ocre - Containers on Zephyr
 
