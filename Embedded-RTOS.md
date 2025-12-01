@@ -105,3 +105,22 @@ Of note, ET-SoC-1 service processor runs FreeRTOS on a minion core in [Service P
 
 Other Links:
 * [DevCon23 - Refactoring FreeRTOS for the Next 20 Years](https://www.youtube.com/watch?v=1qrGycw5zEk) - 2023 talk on future of FreeRTOS from Richard Barry AWS
+
+# 9front
+
+* [9front](https://9front.org/) - Modern fork of [Plan9](http://9p.io/plan9/)
+* [9front git](https://git.9front.org/plan9front/9front/HEAD/info.html) - [9front github mirror](https://github.com/9front/9front)
+* Sponsor: [Plan 9 Foundation](https://p9f.org/)
+
+Notably, there have been efforts to bring 9front to RISC-V 64-bit - see links below.  As of this writing (December 2025), while there is a RISC-V compiler and toolchain available, RISC-V support is not yet integrated into an upstream 9front release.
+
+* [Geoff Collyer: Plan 9 on 64-bit RISC-V](https://www.youtube.com/watch?v=EOg6UzSss2A) - Talk from 9th [IWP9](https://iwp9.org/) (2023)
+* [Geoff Collyer riscv source](http://9p.io/sources/contrib/geoff/riscv/)
+* [Plan 9 on 64-bit RISC-V Whitepaper](https://9e.iwp9.org/9iwp9proceedings.pdf) - page 53 onwards (from 2023)
+* [A Plan 9 C Compiler for RISC-V RV32GC and RV64GC](http://9p.io/sources/contrib/geoff/riscv/c-riscv64.pdf) - Toolchain slides by Richard Miller (from January 2020)
+* [risc-v port progress](https://9fans.topicbox.com/groups/9fans/T2fa5d9bbce09411d-Me21be72ee144f4fc79fc483c/risc-v-port-progress-at-iwp9) - update from May 2025
+
+Other Links:
+* [9front is a weird Unix-based operating system with an even stranger history](https://www.xda-developers.com/9front-weird-unix-based-operating-system-stranger-history/)
+* [NIX OS: Todos](https://9fans.topicbox.com/groups/9fans/T7e645b96f1f70c95-M08b40f86dec00baef6650b24)
+* [NIX on 9front](https://github.com/rminnich/9front/tree/ron_nix)
