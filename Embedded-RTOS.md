@@ -112,6 +112,8 @@ Other Links:
 * [9front git](https://git.9front.org/plan9front/9front/HEAD/info.html) - [9front github mirror](https://github.com/9front/9front)
 * Sponsor: [Plan 9 Foundation](https://p9f.org/)
 
+> 9front is a fork of Plan 9. It was started to remedy a perceived lack of devoted development resources inside Bell Labs, and has accumulated various fixes and improvements.
+
 Notably, there have been efforts to bring 9front to RISC-V 64-bit - see links below.  As of this writing (December 2025), while there is a RISC-V compiler and toolchain available, RISC-V support is not yet integrated into an upstream 9front release.
 
 * [Geoff Collyer: Plan 9 on 64-bit RISC-V](https://www.youtube.com/watch?v=EOg6UzSss2A) - Recorded talk and slides from 9th [IWP9](https://iwp9.org/) (2023)
