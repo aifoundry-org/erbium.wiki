@@ -34,6 +34,7 @@ For metrics several ones are proposed to use:
 * **Accuracy** - For measure of prediction quality, because some frameworks introduce rather extreme optimizations that may affect the overall quality.
 * **Latency** - The amount of time it takes for a neural network to produce a prediction for a single input sample.
 * **Throughput** - The number of predictions produced by a neural network in a given amount of time
+* **Memory footprint** - The amount of memory consumed by the model and a framework itself (since we have a limited resources.)
 
 
 
