@@ -80,12 +80,15 @@ For existing applications that are expecting a POSIX/ANSI interface, NuttX offer
 >
 > Protected Build - Another build option is the protected build. This is essentially the same as the flat build, but uses the MCU’s Memory Protection Unit (MPU) to separate unproctect user address ranges from protected system address ranges. The comments of this Wiki page also apply in this case.
 
+## Python on Apache NuttX
+
 Due to the underlying POSIX compatibility making it easy to port existing applications, the full CPython interpreter has been ported and is available on select NuttX environments.  As of this writing (Nov 2025), it is available on RISC-V QEMU (emulated) and on Espressif’s ESP32-S3.  For more, please see:
 
 * [Python Interpreter on NuttX](https://nuttx.apache.org/docs/latest/applications/interpreters/python/index.html)
 * [FEATURE Python on NuttX: known issues, "TO-DO" list, and general enhancements](https://github.com/apache/nuttx-apps/issues/2884)
+* [nuttx-apps - interpreters/python source](https://github.com/apache/nuttx-apps/tree/master/interpreters/python)
 
-Other links:
+## Other links
 
 * [NuttX Userspace API](https://nuttx.apache.org/docs/latest/reference/user/index.html)
 * [Getting Started with (Apache) NuttX RTOS - Part 1](https://www.embeddedrelated.com/showarticle/1524.php)
