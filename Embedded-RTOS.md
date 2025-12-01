@@ -116,14 +116,21 @@ Other Links:
 
 Notably, there have been efforts to bring 9front to RISC-V 64-bit - see links below.  As of this writing (December 2025), while there is a RISC-V compiler and toolchain available, RISC-V support is not yet integrated into an upstream 9front release.
 
+Talks and slides/papers:
+
 * [Geoff Collyer: Plan 9 on 64-bit RISC-V](https://www.youtube.com/watch?v=EOg6UzSss2A) - Recorded talk and slides from 9th [IWP9](https://iwp9.org/) (2023)
 * [Plan 9 on 64-bit RISC-V Whitepaper](https://9e.iwp9.org/9iwp9proceedings.pdf) - page 53 onwards (from 9th IWP9 in 2023)
 * [A Plan 9 C Compiler for RV32GC and RV64GC](https://www.youtube.com/watch?v=LHJqdXGb0uc) - Video by Richard Miller (from October 2020)
 * [A Plan 9 C Compiler for RISC-V RV32GC and RV64GC](http://9p.io/sources/contrib/geoff/riscv/c-riscv64.pdf) - Slides by Richard Miller (from October 2020)
-* [Geoff Collyer riscv source](http://9p.io/sources/contrib/geoff/riscv/)
-* [9front-riscv-overlay source](https://github.com/Nailim/9front-riscv-overlay/tree/master) - A port of RISCV compiler to 9front.
+
+RISC-V port updates:
 * [Update on RISC-V port](https://9fans.topicbox.com/groups/9fans/Tbe8c3c69c87794db-M2f7fe588c31e9fc9907b6f17) - Update from November 2020
 * [risc-v port progress](https://9fans.topicbox.com/groups/9fans/T2fa5d9bbce09411d-Me21be72ee144f4fc79fc483c/risc-v-port-progress-at-iwp9) - Update from May 2025
+
+Compiler Sources:
+* [Geoff Collyer riscv source](http://9p.io/sources/contrib/geoff/riscv/)
+* [9front-riscv-overlay source](https://github.com/Nailim/9front-riscv-overlay/tree/master) - A port of RISCV compiler to 9front.
+
 
 Other Links:
 * [9front is a weird Unix-based operating system with an even stranger history](https://www.xda-developers.com/9front-weird-unix-based-operating-system-stranger-history/)
