@@ -126,3 +126,5 @@ Other Links:
 * [9front is a weird Unix-based operating system with an even stranger history](https://www.xda-developers.com/9front-weird-unix-based-operating-system-stranger-history/)
 * [NIX OS: Todos](https://9fans.topicbox.com/groups/9fans/T7e645b96f1f70c95-M08b40f86dec00baef6650b24)
 * [NIX on 9front](https://github.com/rminnich/9front/tree/ron_nix)
+* [Embedded Programming on Plan9](https://tilde.club/~kitzman/posts/2024-01-08_embedded_on_p9/)
+* [9FRONT FREQUENTLY QUESTIONED ANSWERS](https://fqa.9front.org/fqa.html)
