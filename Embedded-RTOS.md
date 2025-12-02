@@ -118,23 +118,20 @@ Notably, there have been efforts to bring 9front to RISC-V 64-bit - see links be
 
 Talks and slides/papers:
 
-* [Geoff Collyer: Plan 9 on 64-bit RISC-V](https://www.youtube.com/watch?v=EOg6UzSss2A) - Recorded talk and slides from 9th [IWP9](https://iwp9.org/) (2023)
-* [Plan 9 on 64-bit RISC-V Whitepaper](https://9e.iwp9.org/9iwp9proceedings.pdf) - page 53 onwards (from 9th IWP9 in 2023)
-* [A Plan 9 C Compiler for RV32GC and RV64GC](https://www.youtube.com/watch?v=LHJqdXGb0uc) - Video by Richard Miller (from October 2020)
-* [A Plan 9 C Compiler for RISC-V RV32GC and RV64GC](http://9p.io/sources/contrib/geoff/riscv/c-riscv64.pdf) - Slides by Richard Miller (from October 2020)
+* Geoff Collyer - 9th [IWP9](https://iwp9.org/) (2023): [Plan 9 on 64-bit RISC-V (Video)](https://www.youtube.com/watch?v=EOg6UzSss2A) [Plan 9 on 64-bit RISC-V (Whitepaper)](https://9e.iwp9.org/9iwp9proceedings.pdf) - page 53 onwards
+* Richard Miller - October 2020: [A Plan 9 C Compiler for RV32GC and RV64GC (Video)](https://www.youtube.com/watch?v=LHJqdXGb0uc) [A Plan 9 C Compiler for RISC-V RV32GC and RV64GC (Slides)](http://9p.io/sources/contrib/geoff/riscv/c-riscv64.pdf)
 
-RISC-V port updates:
-* [Update on RISC-V port](https://9fans.topicbox.com/groups/9fans/Tbe8c3c69c87794db-M2f7fe588c31e9fc9907b6f17) - Update from November 2020
-* [risc-v port progress](https://9fans.topicbox.com/groups/9fans/T2fa5d9bbce09411d-Me21be72ee144f4fc79fc483c/risc-v-port-progress-at-iwp9) - Update from May 2025
+RISC-V port update posts on 9fans:
+* November 2020: [Update on RISC-V port](https://9fans.topicbox.com/groups/9fans/Tbe8c3c69c87794db-M2f7fe588c31e9fc9907b6f17)
+* May 2025: [risc-v port progress](https://9fans.topicbox.com/groups/9fans/T2fa5d9bbce09411d-Me21be72ee144f4fc79fc483c/risc-v-port-progress-at-iwp9)
 
-Compiler Sources:
+RISC-V Compiler Sources:
 * [Geoff Collyer riscv source](http://9p.io/sources/contrib/geoff/riscv/)
 * [9front-riscv-overlay source](https://github.com/Nailim/9front-riscv-overlay/tree/master) - A port of RISCV compiler to 9front.
 
-
 Other Links:
+* [9FRONT FREQUENTLY QUESTIONED ANSWERS](https://fqa.9front.org/fqa.html)
+* [Embedded Programming on Plan9](https://tilde.club/~kitzman/posts/2024-01-08_embedded_on_p9/)
 * [9front is a weird Unix-based operating system with an even stranger history](https://www.xda-developers.com/9front-weird-unix-based-operating-system-stranger-history/)
 * [NIX OS: Todos](https://9fans.topicbox.com/groups/9fans/T7e645b96f1f70c95-M08b40f86dec00baef6650b24)
 * [NIX on 9front](https://github.com/rminnich/9front/tree/ron_nix)
-* [Embedded Programming on Plan9](https://tilde.club/~kitzman/posts/2024-01-08_embedded_on_p9/)
-* [9FRONT FREQUENTLY QUESTIONED ANSWERS](https://fqa.9front.org/fqa.html)
