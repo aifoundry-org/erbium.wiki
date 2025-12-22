@@ -40,8 +40,10 @@ From the commercial point of view, the goal of Erbium is not to disrupt the micr
   * I2C/SPI to the Neighborhood
   * GPIOs
      * Interupt
-* Power budget
-  * 0.5W
+* Power
+  * Budget: 0.5W
+  * IO supply for Erbium is 1.8V
+  * Requires 1.8V and 0.8V for operation
 * Die size estimate 4.2m x 4.2m
 * TSMC 16nm fabrication
 * Package: 64 pin, 9x9 QFN
