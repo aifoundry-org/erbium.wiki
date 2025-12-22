@@ -44,10 +44,8 @@ From the commercial point of view, the goal of Erbium is not to disrupt the micr
   * 0.5W
 * Die size estimate 4.2m x 4.2m
 * TSMC 16nm fabrication
-* Packaging
-  * Package size: 9x9
-  * 64 pin QFN
-  * Evaluation board?
+* Package: 64 pin, 9x9 QFN
+* Evaluation board?
      1. Raspberry Pi based?
      2. NXP micro based?
      3. Maybe small FPGA based?
