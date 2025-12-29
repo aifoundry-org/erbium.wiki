@@ -96,6 +96,8 @@ In addition to providing RTL source code with instructions on how to synthesize 
 
 # Other Open Source RTL for FPGAs
 
+* [Awesome RISC-V Soft Cores](https://github.com/PythonLinks/awesome-risc-v-soft-cores) - Compares the different RISC-V soft cores in order to help you select the best one for your application.
+
 ## vexriscv / vexiiriscv
 
 * [VexRiscv](https://github.com/SpinalHDL/VexRiscv) - A FPGA friendly 32 bit RISC-V CPU implementation
