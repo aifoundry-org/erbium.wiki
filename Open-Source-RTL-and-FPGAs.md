@@ -120,3 +120,9 @@ vexriscv plugins for TinyML ISA extensions.
 * [OpenTitan source](https://github.com/lowRISC/opentitan)
 
 Requires Bazel build ; depends upon OpenTitan for select primitives.  DDR4 functionality is stubbed out in open-source RTL.
+
+## Taxi
+
+* [Taxi Transport Library](https://github.com/fpganinja/taxi) - AXI, AXI stream, Ethernet, and PCIe components in System Verilog
+
+> The goal of the Taxi transport library is to provide a set of performant, easy-to-use building blocks in modern System Verilog facilitating data transport and interfacing, both internally via AXI and AXI stream, and externally via Ethernet, PCI express, UART, and I2C. The building blocks are accompanied by testbenches and simulation models utilizing Cocotb and Verilator.
