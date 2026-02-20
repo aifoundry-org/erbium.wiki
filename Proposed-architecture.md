@@ -1,6 +1,6 @@
 # Introduction
 
-Erbium is the first community-driven tapeout merging ET RTL with MRAM and thus creating a basis for the next generation ET SOC design. It can be deployed either in a traditional configuration with the host CPU accessing Erbium as an Intelligent RAM (replacing SRAM and Flash) via Hyperbus OR as a self-hosted array of microcontrollers (with our without a host CPU). Given the somewhat self-contained nature of the 2nd kind of deployment it also happens to be a potentially really great testbed for testing SoC1.5 AKA *Crookshanks* architecture we are considering.
+Erbium is the first community-driven tapeout merging ET RTL with MRAM and thus creating a basis for the next generation ET SOC design. It can be deployed either in a traditional configuration with the host CPU accessing Erbium as an Intelligent RAM (replacing SRAM and Flash) via xSPI OR as a self-hosted array of microcontrollers (with or without a host CPU). Given the somewhat self-contained nature of the 2nd kind of deployment it also happens to be a potentially really great testbed for testing SoC1.5 AKA *Crookshanks* architecture we are considering.
 
 From the commercial point of view, the goal of Erbium is not to disrupt the microcontroller/NPU market (although that would be nice -- hi there Arduino folks!), but rather to allow us to test various hypothesis in the software and hardware domains quickly enough to make sure we're ready for much bigger tapeouts.
 
